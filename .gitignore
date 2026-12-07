@@ -11,3 +11,4 @@ __pycache__/
 .next/
 .vercel/
 series/brand.json
+backup/
